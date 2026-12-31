@@ -1,0 +1,103 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Nuxt and Nitro build output
+.nuxt/
+.output/
+.nitro/
+dist/
+.cache/
+.data/
+
+# Tests and coverage
+coverage/
+.vitest/
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+*.local
+.npmrc
+.npmrc.local
+.pnpmrc
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yaml
+docker-compose.override.yml
+
+# Credentials, certificates, and private keys
+secrets/
+.secrets/
+private/
+*.secret
+*.secrets
+*.credentials
+*.token
+*.tokens
+*token*.json
+*secret*.json
+*credential*.json
+*password*.json
+credentials*.json
+service-account*.json
+serviceAccount*.json
+firebase-adminsdk-*.json
+*-service-account.json
+*-private-key.json
+*.pem
+*.key
+*.keystore
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+
+# Cloud and deployment credentials
+.aws/
+.azure/
+.gcloud/
+.vercel/
+.netlify/
+.wrangler/
+terraform.tfvars
+terraform.tfvars.json
+*.tfvars
+*.tfvars.json
+
+# Database dumps and local backups
+/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+/backups/
+/db/backups/
+*.dump
+*.backup
+*.pgdump
+*.dump.sql
+*.sql.gz
+
+# Logs, process files, and debug output
+*.log
+*.pid
+*.pid.lock
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~

@@ -1,0 +1,36 @@
+{
+  "name": "spearmint",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "lint": "eslint .",
+    "migrate:postgres": "node scripts/import-postgres-json.mjs",
+    "preview": "nuxt preview",
+    "test": "vitest run",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.3.1",
+    "nuxt": "^4.5.1",
+    "vue": "^3.5.40",
+    "vue-router": "^5.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.16.0",
+    "@types/node": "^24.13.3",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/test-utils": "^2.4.6",
+    "eslint": "^9.39.5",
+    "happy-dom": "^20.11.1",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.10",
+    "vue-tsc": "^3.3.9"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    environment:
+      NUXT_DATABASE_PATH: /app/data/spearmint.sqlite
+      NUXT_ADMIN_QUERY_KEY: ${NUXT_ADMIN_QUERY_KEY:-}
+      NUXT_MCP_BEARER_TOKEN: ${NUXT_MCP_BEARER_TOKEN:-}
+      NUXT_PUBLIC_CURRENCY: ${NUXT_PUBLIC_CURRENCY:-USD}
+      NUXT_PUBLIC_LOCALE: ${NUXT_PUBLIC_LOCALE:-en-US}
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

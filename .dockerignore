@@ -1,0 +1,11 @@
+node_modules
+.nuxt
+.output
+.git
+.env
+coverage
+*.log
+data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
