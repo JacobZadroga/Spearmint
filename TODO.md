@@ -1,5 +1,8 @@
 # Spearmint product roadmap
 
+
+ MANUAL NOTE, add better backup management, it should persist somewhere in the home folder not just the place the repo lives, cause if I overwrite the repo or pull from main I don't want it to get overwritten
+
 Spearmint already covers transaction entry and editing, CSV import/export, split transactions, category review, monthly cash-flow breakdowns, account balances, database backups, and an administrative SQL console.
 
 The next releases should help a user answer three questions with less effort:
